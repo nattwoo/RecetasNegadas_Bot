@@ -1,0 +1,9 @@
+# Carpetas de dependencias y caché (Muy pesadas)
+node_modules/
+.wwebjs_cache/
+
+# Datos de sesión privada (¡Si subes esto, otros pueden entrar a tu WhatsApp!)
+.wwebjs_auth/
+
+# Archivos de bloqueo de versiones (Opcional, pero recomendado)
+package-lock.json
